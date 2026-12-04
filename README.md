@@ -119,8 +119,8 @@ My career focus: writing quality software starts with testing it well.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hareen2003&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hareen2003&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=hareen2003&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=hareen2003&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 
 <img src="https://streak-stats.demolab.com/?user=hareen2003&theme=tokyonight&hide_border=true&background=0d1117" />
 
@@ -150,4 +150,5 @@ My career focus: writing quality software starts with testing it well.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:3b2a8f,100:0d1117&height=100&section=footer" width="100%"/>
 
 </div>
+
 
